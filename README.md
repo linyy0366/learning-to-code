@@ -1,40 +1,40 @@
 # Learning to Code
 
-My notes, exercises, and small projects while I learn programming.
+从零开始学编程的地方。这里不装大佬，只有笔记、练习，和迟早会写出来的小工具。
 
-## First language: Python
+## 第一门语言：Python
 
-I'm starting with Python because it is readable for beginners, useful for automation and small tools, and has a large ecosystem to grow into (web, data, and AI).
+选它没什么浪漫理由：好上手、能写自动化小工具，以后想往数据或 AI 方向走也不用推倒重来。先把一门学明白，再谈其他的。
 
-## Week 1 plan (2026-12-13 to 2026-12-19)
+## 第一周计划（2026-12-13 至 2026-12-19）
 
-About 30-45 minutes a day. Each day ends with one small commit.
+每天 30-45 分钟，每天留一个小提交。贪多嚼不烂，先把节奏跑起来。
 
-- [ ] Day 1 - Install Python and VS Code; run my first `hello.py`
-- [ ] Day 2 - Variables, numbers, strings, and `input()` / `print()`
-- [ ] Day 3 - Conditionals (`if` / `elif` / `else`); build a number-guessing game
-- [ ] Day 4 - Loops (`for` / `while`); practice with small exercises
-- [ ] Day 5 - Lists and dictionaries; store and look up simple data
-- [ ] Day 6 - Functions; refactor the guessing game into functions
-- [ ] Day 7 - Mini project: a command-line to-do list; write up what I learned
+- [ ] Day 1 - 装好 Python 和 VS Code，跑通第一个 `hello.py`
+- [ ] Day 2 - 变量、数字、字符串，`input()` / `print()`
+- [ ] Day 3 - 条件判断（`if` / `elif` / `else`），做个猜数字游戏
+- [ ] Day 4 - 循环（`for` / `while`），刷几道小练习
+- [ ] Day 5 - 列表和字典，存数据、查数据
+- [ ] Day 6 - 函数，把猜数字游戏重构一遍
+- [ ] Day 7 - 小项目：命令行待办清单，再写一篇本周总结
 
-## Roadmap
+## 后面的路
 
-- [ ] Git and GitHub basics
-- [ ] Programming fundamentals: variables, conditionals, loops, functions
-- [ ] Data structures and problem solving
-- [ ] Working with files and APIs
-- [ ] Build and publish small projects
-- [ ] Testing, debugging, and reading other people's code
+- [ ] Git 和 GitHub 用顺手
+- [ ] 编程基础：变量、条件、循环、函数
+- [ ] 数据结构和解题思路
+- [ ] 文件处理和调用 API
+- [ ] 做出能用的小项目并发布
+- [ ] 测试、调试，学会读别人的代码
 
-## How this repo is organized
+## 这个仓库怎么放东西
 
-- `notes/` - concepts in my own words
-- `exercises/` - small practice problems
-- `projects/` - things I build to apply what I learn
+- `notes/` - 用自己的话记的概念，抄的不算
+- `exercises/` - 小练习，错题也留着
+- `projects/` - 真正动手做的东西
 
-## Learning log
+## 学习日志
 
-| Date | What I did |
+| 日期 | 干了什么 |
 | --- | --- |
-| 2026-12-12 | Set up my GitHub profile and this learning repository; chose Python as my first language |
+| 2026-12-12 | 建好 GitHub 主页和这个仓库，定下先学 Python |
